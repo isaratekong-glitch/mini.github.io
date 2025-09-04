@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameGuideHub - หน้าแรก</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f6f9;
+      color: #333;
+    }
+    header {
+      background: #4a69bd;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #6a89cc;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      margin-bottom: 15px;
+      text-align: center;
+    }
+    .games {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .card h3 {
+      margin: 10px 0 5px;
+    }
+    .card p {
+      font-size: 14px;
+      color: #555;
+    }
+    footer {
+      background: #4a69bd;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>GameGuideHub</h1>
+    <p>รวมเกมน่าเล่นแห่งปี 2025</p>
+  </header>
+
+  <nav>
+    <a href="#">หน้าแรก</a>
+    <a href="#">คู่มือเกม</a>
+    <a href="#">รีวิว</a>
+    <a href="#">ติดต่อ</a>
+  </nav>
+
+  <div class="container">
+    <h2>🎮 เกมน่าเล่นประจำปี</h2>
+    <div class="games">
+      <div class="card">
+        <img src="images/eldenring.jpg" alt="Elden Ring">
+        <h3>Elden Ring</h3>
+        <p>เกม Action RPG ที่ได้รับรางวัล Game of the Year เต็มไปด้วยความท้าทาย</p>
+      </div>
+
+      <div class="card">
+        <img src="images/cyberpunk.jpg" alt="Cyberpunk 2077">
+        <h3>Cyberpunk 2077</h3>
+        <p>โลกอนาคตสุดล้ำ เต็มไปด้วยภารกิจ การต่อสู้ และการผจญภัย</p>
+      </div>
+
+      <div class="card">
+        <img src="images/nomanssky.jpg" alt="No Man's Sky">
+        <h3>No Man's Sky</h3>
+        <p>สำรวจจักรวาลอันกว้างใหญ่และสร้างฐานของคุณเอง</p>
+      </div>
+
+      <div class="card">
+        <img src="images/finalfantasyxvi.jpg" alt="Final Fantasy XVI">
+        <h3>Final Fantasy XVI</h3>
+        <p>ตำนานไฟนอลแฟนตาซีล่าสุด เนื้อเรื่องเข้มข้นและการต่อสู้สุดอลังการ</p>
+      </div>
+      
+      <div class="card">
+        <img src="images/nomanssky.jpg" alt="No Man's Sky">
+        <h3>No Man's Sky</h3>
+        <p>สำรวจจักรวาลอันกว้างใหญ่และสร้างฐานของคุณเอง</p>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 GameGuideHub | พัฒนาโดย อิศเรศว์</p>
+  </footer>
+
+</body>
+</html>
